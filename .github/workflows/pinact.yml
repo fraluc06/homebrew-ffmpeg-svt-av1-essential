@@ -42,7 +42,7 @@ jobs:
         with:
           # sign-commits is not usable here: the GITHUB_TOKEN cannot create
           # commits that touch .github/workflows (needs a GitHub App token).
-          token: ${{ secrets.COMMITTER_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           # GitHub verifies an SSH signature against the committer email, so the
           # committer must be the account that owns the signing key. The action's
           # default would be github-actions[bot] -> "unknown_key".
