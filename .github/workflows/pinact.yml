@@ -13,6 +13,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      workflows: write
 
     steps:
       - name: Checkout repository
@@ -40,8 +41,8 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
-          # sign-commits is not usable here: the GITHUB_TOKEN cannot create
-          # commits that touch .github/workflows (needs a GitHub App token).
+          # `workflows: write` above allows GITHUB_TOKEN to push updates
+          # to files under .github/workflows/.
           token: ${{ secrets.GITHUB_TOKEN }}
           # GitHub verifies an SSH signature against the committer email, so the
           # committer must be the account that owns the signing key. The action's
