@@ -40,11 +40,10 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
-          # GITHUB_TOKEN lacks the `workflows` permission, so GitHub rejects
-          # pushes that update files under .github/workflows/. To open the
-          # pinact PR, use a token (PAT/GitHub App) with Workflows: write
-          # here instead, e.g. ${{ secrets.COMMITTER_TOKEN }}.
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # GITHUB_TOKEN lacks the `workflows` permission needed to push
+          # updates under .github/workflows/, so use COMMITTER_TOKEN
+          # (PAT/GitHub App token with Workflows: write).
+          token: ${{ secrets.COMMITTER_TOKEN }}
           # GitHub verifies an SSH signature against the committer email, so the
           # committer must be the account that owns the signing key. The action's
           # default would be github-actions[bot] -> "unknown_key".
