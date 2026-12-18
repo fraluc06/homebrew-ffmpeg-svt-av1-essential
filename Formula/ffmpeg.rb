@@ -14,9 +14,9 @@ class Ffmpeg < Formula
   end
 
   bottle do
-    root_url "https://github.com/fraluc06/homebrew-ffmpeg-svt-av1-essential/releases/download/ffmpeg-9.1"
-    sha256 arm64_tahoe:  "2bfffff471df977f9026f26cec91f51a2ba41135c244c49393dbc44bb444d032"
-    sha256 x86_64_linux: "d184793330a525cef1a844f3bdfe52994dc726252cfe8e2eccd6fe04c9cc43f4"
+    root_url "https://github.com/fraluc06/homebrew-ffmpeg-svt-av1-essential/releases/download/ffmpeg-9.1_1"
+    sha256 arm64_tahoe:  "57b6f67f170eb16579014c1bda268dc9d53a1d203e7b8d65401fb97df0b9d3ac"
+    sha256 x86_64_linux: "1765ed8d6a261ab13da94c2ae89f88b2954043a548fe7dda237196e72f7a2fa1"
   end
 
   depends_on "pkgconf" => :build
