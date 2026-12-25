@@ -1,8 +1,8 @@
 class Libdovi < Formula
   desc "C library for Dolby Vision metadata parsing and writing"
   homepage "https://github.com/quietvoid/dovi_tool"
-  url "https://github.com/quietvoid/dovi_tool/archive/refs/tags/libdovi-3.4.0.tar.gz"
-  sha256 "8eac4d1c3134f53e8eb216db6450307a737425844113e480d1e9713c142a9fa2"
+  url "https://github.com/quietvoid/dovi_tool/archive/refs/tags/libdovi-3.5.0.tar.gz"
+  sha256 "5bf61b3da2fe1a185d87bc35e4e75e6f87236bf52ab282503376df911cb19207"
   license "MIT"
 
   bottle do
